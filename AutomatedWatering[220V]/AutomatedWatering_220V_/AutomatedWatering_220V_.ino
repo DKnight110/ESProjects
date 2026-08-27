@@ -25,7 +25,7 @@
 //#define BUTTON_DEBOUNCE_LIMIT   5
 #define BUTTON_DEBOUNCE_LIMIT   2
 #define COOL_OFF_PERIOD         20 /* s */
-#define VALVE_MOVE_TIME_MS      20000 /* ms */
+#define VALVE_MOVE_TIME_MS      30000 /* ms */
 
 #define MAX_TRIES_MQTT          20 /* After 20 retries, reconnect wifi & close valve */
 #define MAX_TRIES_WIFI          20 /* After 20 retires, reset the board */
