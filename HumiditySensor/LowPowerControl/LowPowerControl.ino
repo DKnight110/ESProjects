@@ -44,7 +44,7 @@ SendOnlySoftwareSerial Serial(SERIAL_TX);
 
 #define INT_TO_SLEEP_TIME(x)  ((x) / AT_TINY_SLEEP_TIME)
 
-volatile int watchdog_counter = 0;
+volatile int watchdog_counter = INT_TO_SLEEP_TIME(MEASUREMENT_INT); // force to do measurement at startup
 uint8_t switch_wakeup = 0;
 uint8_t shdn_esp_next_wakeup = 0;
 uint8_t esp_cycles = ESP_ON_CYCLES;
